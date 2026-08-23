@@ -25,6 +25,84 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/poslugy.html"
+  to = "/poslugy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/kovryky-na-shody.html"
+  to = "/kovryky-na-shody"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/montazh-kovrykiv.html"
+  to = "/montazh-kovrykiv"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/galereya-nashyh-robit.html"
+  to = "/galereya-nashyh-robit"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/kontakty.html"
+  to = "/kontakty"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/galereya/kovryky-na-shody-london.html"
+  to = "/galereya/kovryky-na-shody-london"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/galereya/kovryky-na-shody-palermo.html"
+  to = "/galereya/kovryky-na-shody-palermo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/galereya/kovryky-na-shody-madryd.html"
+  to = "/galereya/kovryky-na-shody-madryd"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/galereya/kovryky-na-shody-sevilla.html"
+  to = "/galereya/kovryky-na-shody-sevilla"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/galereya/kovryky-na-shody-denver.html"
+  to = "/galereya/kovryky-na-shody-denver"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/galereya/kovryky-na-shody-stanford.html"
+  to = "/galereya/kovryky-na-shody-stanford"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/galereya/kovryky-na-shody-dyuna.html"
+  to = "/galereya/kovryky-na-shody-dyuna"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/galereya/kovryky-na-shody-sprynt.html"
+  to = "/galereya/kovryky-na-shody-sprynt"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
